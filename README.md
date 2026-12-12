@@ -7,6 +7,10 @@ Python Programming Internship**, provided by **SkillNexis**.
 The repository is organized week-wise. This folder contains the **Week 1
 -- Python Basics & Control Structures** assignments and mini project.
 
+## Acknowledgement
+I would like to sincerely thank **SkillNexis** for providing me with this opportunity to participate in the 4-week Python Programming Internship. I am grateful for the chance to strengthen my Python programming skills, gain practical experience, and apply what I have learned through these assignments and mini projects.
+Thank you to the SkillNexis team for your support and for providing this valuable learning opportunity.
+
 ## Week 1: Python Basics & Control Structures
 
 ### Topics Covered
